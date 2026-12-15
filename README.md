@@ -14,5 +14,4 @@ Always recruiting 🤝
 
 [![WorkOnward](https://img.shields.io/badge/WorkOnward-workonward.com-7C3AED?style=for-the-badge)](https://workonward.com)
 [![HireTahoe](https://img.shields.io/badge/HireTahoe-7M_jobs-9333EA?style=for-the-badge)](https://hiretahoe.com)
-[![Kayla Health](https://img.shields.io/badge/Kayla_Health-kaylahealth.com-EC4899?style=for-the-badge)](https://kaylahealth.com)
 [![Holly OS](https://img.shields.io/badge/Holly_OS-hollyos.app-0EA5E9?style=for-the-badge)](https://hollyos.app)
